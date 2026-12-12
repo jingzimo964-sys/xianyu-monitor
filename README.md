@@ -2,7 +2,21 @@
 
 基于 **FastAPI + Vue 3** 的闲鱼商品监控与运营平台骨架：包含完整的数据模型、API 层、前端界面、监控调度、飞书通知与 AI 研判流程。
 
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](backend/requirements.txt)
+[![Vue](https://img.shields.io/badge/vue-3-42b883.svg)](frontend/package.json)
+
 > 本仓库**不包含**采集实现与自动操作实现（登录、页面解析、下单、砍价、发起会话），这些位于独立的适配层，由部署方自行接入。因此开箱即可启动、可看界面、可配置规则，但不会产生真实抓取数据。
+
+## 界面预览
+
+商品列表：多条件筛选、图片状态、订单/聊天入口与批量操作。
+
+![商品列表](docs/screenshots/items.png)
+
+型号分析：按型号聚合近 30 天均价、在售数量与封面。
+
+![型号分析](docs/screenshots/model-analytics.png)
 
 ## 能力矩阵
 
